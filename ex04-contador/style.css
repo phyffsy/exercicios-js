@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #1a1a2e;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 40px;
+  width: 360px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+h1 {
+  color: #e94560;
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.descricao {
+  color: #a0a0b0;
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+}
+
+.numero-contador {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #4ecca3;
+  margin-bottom: 32px;
+  transition: color 0.3s;
+  min-height: 96px;
+  line-height: 1;
+}
+
+.numero-contador.negativo {
+  color: #e94560;
+}
+
+.numero-contador.zero {
+  color: #a0a0b0;
+}
+
+.botoes {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  padding: 12px 24px;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.btn-diminuir {
+  background: #e94560;
+  color: #fff;
+  flex: 1;
+}
+
+.btn-diminuir:hover {
+  background: #c73652;
+}
+
+.btn-zerar {
+  background: #0f3460;
+  color: #a0a0b0;
+  flex: 1;
+  font-size: 0.95rem;
+}
+
+.btn-zerar:hover {
+  background: #1a4a80;
+  color: #fff;
+}
+
+.btn-aumentar {
+  background: #4ecca3;
+  color: #1a1a2e;
+  flex: 1;
+}
+
+.btn-aumentar:hover {
+  background: #3ab892;
+}

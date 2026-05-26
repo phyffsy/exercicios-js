@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 07 - Área do Retângulo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Exercício 07</h1>
+    <p class="descricao">Calculadora de Área do Retângulo</p>
+    <div class="desenho-retangulo" id="desenhoRetangulo">
+      <div class="label-base">Base</div>
+      <div class="label-altura">Altura</div>
+    </div>
+    <div class="form-box">
+      <input type="number" id="inputBase" placeholder="Base (cm)" step="0.1" min="0">
+      <input type="number" id="inputAltura" placeholder="Altura (cm)" step="0.1" min="0">
+      <button id="btnCalcular">Calcular Área</button>
+    </div>
+    <div id="resultado" class="resultado-box escondido">
+      <p class="label-resultado">Área total:</p>
+      <p id="valorArea" class="valor-grande"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

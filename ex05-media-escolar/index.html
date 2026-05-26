@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 05 - Média Escolar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Exercício 05</h1>
+    <p class="descricao">Calculadora de Média Escolar</p>
+    <div class="form-box">
+      <input type="number" id="inputNota1" placeholder="Primeira nota (0 a 10)" min="0" max="10" step="0.1">
+      <input type="number" id="inputNota2" placeholder="Segunda nota (0 a 10)" min="0" max="10" step="0.1">
+      <input type="number" id="inputNota3" placeholder="Terceira nota (0 a 10)" min="0" max="10" step="0.1">
+      <button id="btnCalcular">Calcular Média</button>
+    </div>
+    <div id="resultado" class="resultado-box escondido">
+      <p id="textoResultado" class="texto-resultado"></p>
+      <p id="situacao" class="situacao"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

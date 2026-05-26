@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 06 - Conversor de Moeda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Exercício 06</h1>
+    <p class="descricao">Conversor de Reais para Dólares</p>
+    <div class="form-box">
+      <div class="input-com-label">
+        <span class="prefixo">R$</span>
+        <input type="number" id="inputReais" placeholder="Valor em Reais" step="0.01">
+      </div>
+      <div class="input-com-label">
+        <span class="prefixo">$</span>
+        <input type="number" id="inputCotacao" placeholder="Cotação do Dólar (ex: 5.50)" step="0.01">
+      </div>
+      <button id="btnConverter">Converter</button>
+    </div>
+    <div id="resultado" class="resultado-box escondido">
+      <p class="label-resultado">Equivale a:</p>
+      <p id="valorDolar" class="valor-grande"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

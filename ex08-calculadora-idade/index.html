@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 08 - Calculadora de Idade</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Exercício 08</h1>
+    <p class="descricao">Calculadora de Idade</p>
+    <div class="form-box">
+      <input type="number" id="inputAnoNascimento" placeholder="Ano de nascimento (ex: 2000)" min="1900" max="2025">
+      <input type="number" id="inputAnoAtual" placeholder="Ano atual (ex: 2025)" min="1900" max="2100">
+      <button id="btnCalcular">Calcular Idade</button>
+    </div>
+    <div id="resultado" class="resultado-box escondido">
+      <p id="textoIdade" class="texto-idade"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
